@@ -1,0 +1,1 @@
+You can arrange or decorate the display according to what is provided, just pretend you are in your own home.
