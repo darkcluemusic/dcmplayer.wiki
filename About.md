@@ -1,4 +1,4 @@
-[<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_003.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_003.png)
+[<img alt="dcmplayer" title="DCM Player | About" width="30%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_003.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_003.png) [<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/ml_003.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/m2_003.png)
 
 The information center that we provide for how to use the DCM Player application
 
