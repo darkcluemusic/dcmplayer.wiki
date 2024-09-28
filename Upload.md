@@ -1,3 +1,3 @@
-[<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_004.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_004.png)
+[<img alt="dcmplayer" title="DCM Player | Upload" width="30%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_005.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_005.png) [<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/ml_005.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/m2_005.png)
 
 Make sure everything is filled in correctly and to create a text/json lyrics file you can go to [here](https://darkcluemusic.github.io/lyrics-maker/).
