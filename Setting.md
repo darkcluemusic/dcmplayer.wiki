@@ -1,3 +1,3 @@
-[<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_003.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshoot/desktop_003.png)
+[<img alt="dcmplayer" title="DCM Player | Settings" width="30%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_004.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/mp_004.png) [<img alt="dcmplayer" title="dcmplayer" width="50%" src="https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/ml_004.png" />](https://raw.githubusercontent.com/darkcluemusic/dcmplayer/refs/heads/main/screenshot/m2_004.png)
 
 You can arrange or decorate the display according to what is provided, just pretend you are in your own home and manage your posts.
